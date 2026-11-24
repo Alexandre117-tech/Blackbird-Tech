@@ -1,0 +1,22 @@
+BLACKBIRD MÍDIA — WEBSITE MULTIPÁGINA
+
+Páginas:
+- index.html
+- sobre.html
+- servicos.html
+- solucoes.html
+- projetos.html
+- processo.html
+- faq.html
+- contacto.html
+
+Como abrir:
+1. Extraia a pasta do ZIP.
+2. Abra index.html no navegador ou utilize a extensão Live Server do VS Code.
+3. Edite css/style.css para alterar o design global.
+4. Edite js/contacto.js para alterar o comportamento do formulário.
+
+IMPORTANTE:
+Os contactos, endereço e email foram mantidos do código de referência fornecido.
+O formulário abre o cliente de email ou WhatsApp do visitante; não armazena nem envia os dados para um servidor.
+A página de projetos contém exemplos ilustrativos, não afirma que sejam trabalhos já realizados.

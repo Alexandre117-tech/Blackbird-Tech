@@ -1,0 +1,286 @@
+/* =========================================================
+   PROJETOS (projetos.html) — Estilização exclusiva da tela
+   4 categorias organizadas + Ver mais progressivo
+   ========================================================= */
+
+.projetos-page {
+  --pj-paper: #ffffff;
+  --pj-soft: #f5f5f7;
+  --pj-ink: #0b0b0c;
+  --pj-muted: #52525b;
+  --pj-line: #e4e4e7;
+  --pj-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.projetos-page main h1,
+.projetos-page main h2,
+.projetos-page main h3 {
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+/* 1. HERO + ATALHOS DAS 4 CATEGORIAS */
+.projetos-page .page-hero {
+  background: var(--bg);
+  color: var(--text);
+  padding-block: clamp(114px, 13vw, 160px) 72px;
+  border-bottom: 1px solid var(--line);
+}
+
+.projetos-page .cat-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.projetos-page .cat-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+  text-decoration: none;
+  font: 500 0.78rem var(--mono);
+  letter-spacing: 0.04em;
+  transition: background 0.25s var(--pj-ease), color 0.25s var(--pj-ease), border-color 0.25s var(--pj-ease), transform 0.25s var(--pj-ease);
+}
+
+.projetos-page .cat-pill:hover {
+  background: #ffffff;
+  color: #0b0b0c;
+  border-color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* 2. SECÇÕES DE CATEGORIA (ALTERNÂNCIA BRANCO / CINZA SUAVE) */
+.projetos-page .proj-section {
+  background: var(--pj-paper);
+  padding-block: clamp(64px, 8vw, 96px);
+  border-bottom: 1px solid var(--pj-line);
+}
+
+.projetos-page .proj-section.alt-bg {
+  background: var(--pj-soft);
+}
+
+.projetos-page .section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 680px;
+  margin-bottom: 32px;
+}
+
+.projetos-page .sec-kicker {
+  font: 600 0.72rem var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pj-muted);
+}
+
+.projetos-page .section-head h2 {
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  color: var(--pj-ink);
+  margin: 0;
+}
+
+.projetos-page .section-head p {
+  margin: 4px 0 0;
+  color: var(--pj-muted);
+  font-size: 0.96rem;
+}
+
+/* 3. GRELHA DE 3 COLUNAS */
+.projetos-page .grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 0;
+}
+
+.projetos-page .card.project {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid var(--pj-line);
+  border-radius: 18px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.04);
+  transition: transform 0.3s var(--pj-ease), border-color 0.3s var(--pj-ease), box-shadow 0.3s var(--pj-ease);
+}
+
+.projetos-page .card.project[hidden] {
+  display: none;
+}
+
+.projetos-page .card.project.is-revealing {
+  animation: pjCardIn 0.4s var(--pj-ease) both;
+}
+
+.projetos-page .card.project:hover {
+  transform: translateY(-6px);
+  border-color: var(--pj-ink);
+  box-shadow: 0 20px 42px rgba(0, 0, 0, 0.11);
+}
+
+/* Faixa superior do cartão com distinção por categoria */
+.projetos-page .project-art {
+  height: 156px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #18181c 0%, #0b0b0c 100%);
+  border-bottom: 1px solid #262628;
+  font: 700 1.45rem var(--mono);
+  letter-spacing: -0.02em;
+  color: #e4e4e7;
+  padding: 16px;
+  text-align: center;
+  transition: color 0.25s var(--pj-ease);
+}
+
+.projetos-page #sistemas .project-art {
+  background: linear-gradient(135deg, #12151c 0%, #0b0b0c 100%);
+}
+
+.projetos-page #landing-pages .project-art {
+  background: linear-gradient(135deg, #1f1f24 0%, #101013 100%);
+}
+
+.projetos-page #portais-eventos .project-art {
+  background: linear-gradient(135deg, #17171b 0%, #0b0b0c 100%);
+}
+
+.projetos-page .card.project:hover .project-art {
+  color: #ffffff;
+}
+
+/* Conteúdo interno */
+.projetos-page .project .inside {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 22px 24px 24px;
+}
+
+.projetos-page .project .tag {
+  display: inline-block;
+  font: 600 0.68rem var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pj-muted);
+  margin-bottom: 8px;
+}
+
+.projetos-page .project h3 {
+  font-size: 1.12rem;
+  color: var(--pj-ink);
+  margin-bottom: 8px;
+}
+
+.projetos-page .project p {
+  margin: 0;
+  color: var(--pj-muted);
+  font-size: 0.9rem;
+  line-height: 1.62;
+}
+
+/* Botão do projeto */
+.projetos-page .card-actions {
+  margin-top: auto;
+  padding-top: 18px;
+}
+
+.projetos-page .card-actions .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 999px;
+  border: 1px solid var(--pj-ink);
+  background: var(--pj-ink);
+  color: #ffffff;
+  transition: background 0.2s var(--pj-ease), transform 0.2s var(--pj-ease);
+}
+
+.projetos-page .card-actions .btn:hover {
+  background: #27272a;
+  border-color: #27272a;
+  transform: translateY(-2px);
+}
+
+/* 4. BOTÃO "VER MAIS" DA SECÇÃO */
+.projetos-page .more-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.projetos-page .btn-more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 26px;
+  border-radius: 999px;
+  border: 1.5px solid var(--pj-ink);
+  background: transparent;
+  color: var(--pj-ink);
+  font: 600 0.86rem var(--font);
+  cursor: pointer;
+  transition: background 0.25s var(--pj-ease), color 0.25s var(--pj-ease), transform 0.25s var(--pj-ease);
+}
+
+.projetos-page .btn-more:hover,
+.projetos-page .btn-more.is-open {
+  background: var(--pj-ink);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+@keyframes pjCardIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================================================
+   RESPONSIVIDADE
+   ========================================================= */
+@media (max-width: 1000px) {
+  .projetos-page .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .projetos-page .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projetos-page .cat-nav {
+    flex-direction: column;
+  }
+
+  .projetos-page .cat-pill,
+  .projetos-page .card-actions .btn,
+  .projetos-page .btn-more {
+    width: 100%;
+    justify-content: center;
+  }
+}
