@@ -10,16 +10,40 @@
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<header><div class="wrap bar"><a class="logo" href="index.html"><span class="logo-mark">B</span> BLACKBIRD <small>dev</small></a><button id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">☰</button><nav id="menu" aria-label="Menu principal"><ul><li><a href="index.html">Início</a></li>
-<li><a href="sobre.html">Sobre nós</a></li>
-<li><a href="servicos.html">Serviços</a></li>
-<li><a href="solucoes.html">Soluções</a></li>
-<li><a href="projetos.html">Projetos</a></li>
-<li><a href="processo.html">Processo</a></li>
-<li><a href="faq.html">Perguntas</a></li>
-<li><a href="contacto.html" class="active" aria-current="page">Contacto</a></li><li><a class="cta" href="contacto.html">Pedir orçamento ↗</a></li></ul></nav></div></header>
-<main><section class="page-hero"><div class="wrap"><span class="chip">Vamos conversar</span><h1>Conte-nos o que precisa de construir.</h1><p class="lead">Partilhe os seus objetivos. Vamos analisar o pedido e preparar o próximo passo.</p></div></section><section class="alt"><div class="wrap contact-grid"><div><h2>Fale com a BlackBird.</h2><p class="muted">Estamos disponíveis para conversar sobre websites, sistemas, plataformas e soluções digitais.</p><div class="info"><div><b>Email</b><a href="mailto:executive@blackbird.com">executive@blackbird.com</a></div><div><b>Telefone e WhatsApp</b><a href="tel:+258847161651">+258 84 7161 651</a></div><div><b>Localização</b><span>Av. Ho Chi Min, N.º 669, Maputo</span></div></div></div><form id="contactForm"><div class="form-row"><label>Nome<input name="nome" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div><label>Empresa (opcional)<input name="empresa" autocomplete="organization"></label><label>O que precisa?<select name="tipo" required><option value="">Escolha uma opção</option><option>Website ou landing page</option><option>Sistema de gestão (ERP)</option><option>Automação de processos</option><option>Portal para eventos</option><option>Aplicação ou API à medida</option><option>Manutenção e suporte</option><option>Outro</option></select></label><label>Conte-nos sobre o projeto<textarea name="mensagem" required placeholder="Objetivo, funcionalidades, prazo e outras informações..."></textarea></label><div class="actions"><button class="btn btn-solid" type="submit">Enviar por email ↗</button><button class="btn btn-line" type="button" id="sendWhatsApp">Enviar por WhatsApp</button></div><p class="status" id="formStatus" role="status" aria-live="polite"></p><small class="muted">O formulário prepara uma mensagem no seu email ou WhatsApp; não envia dados para um servidor.</small></form></div></section></main>
+  <header class="nav" id="nav">
+    <a class="logo" href="index.html" aria-label="BlackBird Tech, início">
+      BLA<svg viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10.5"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(0 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(60 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(120 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(180 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(240 12 12)"/>
+        <path d="M12 1.5 L18.5 11.5" transform="rotate(300 12 12)"/>
+      </svg>KBIRD
+      <small>Tech</small>
+    </a>
+
+    <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="menuList">
+      Menu
+    </button>
+
+    <ul id="menuList">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="sobre.html">Sobre nós</a></li>
+      <li><a href="servicos.html">Serviços</a></li>
+      <li><a href="projetos.html" aria-current="page">Projetos</a></li>
+      <li><a href="https://blackbird-inky.vercel.app/" class="tech-link">Blackbird <span>Tech</span></a></li>
+      <li><a class="cta-nav" href="contacto.html">Falar Conosco</a></li>
+    </ul>
+  </header>
+
+
+
+<main><section class="page-hero"><div class="wrap"><span class="chip">Vamos conversar</span><h1>Conte-nos o que precisa de construir.</h1><p class="lead">Partilhe os seus objetivos. Vamos analisar o pedido e preparar o próximo passo.</p></div></section><section class="alt"><div class="wrap contact-grid"><div><h2>Fale com a BlackBird.</h2><p class="muted">Estamos disponíveis para conversar sobre websites, sistemas, plataformas e soluções digitais.</p><div class="info"><div><b>Email</b><a href="mailto:executive@blackbird.com">executive@blackbird.com</a></div><div><b>Telefone e WhatsApp</b><a href="tel:+258847161651">+258 84 7161 651/ 83 3741 968</a></div><div><b>Localização</b><span>Av. Ho Chi Min, N.º 669, Maputo</span></div></div></div><form id="contactForm"><div class="form-row"><label>Nome<input name="nome" autocomplete="name" required></label><label>Email<input name="email" type="email" autocomplete="email" required></label></div><label>Empresa (opcional)<input name="empresa" autocomplete="organization"></label><label>O que precisa?<select name="tipo" required><option value="">Escolha uma opção</option><option>Website ou landing page</option><option>Sistema de gestão (ERP)</option><option>Automação de processos</option><option>Portal para eventos</option><option>Aplicação ou API à medida</option><option>Manutenção e suporte</option><option>Outro</option></select></label><label>Conte-nos sobre o projeto<textarea name="mensagem" required placeholder="Objetivo, funcionalidades, prazo e outras informações..."></textarea></label><div class="actions"><button class="btn btn-solid" type="submit">Enviar por email ↗</button><button class="btn btn-line" type="button" id="sendWhatsApp">Enviar por WhatsApp</button></div><p class="status" id="formStatus" role="status" aria-live="polite"></p><small class="muted">O formulário prepara uma mensagem no seu email ou WhatsApp; não envia dados para um servidor.</small></form></div></section></main>
 <footer><div class="wrap"><span>© <span id="year"></span> BlackBird Mídia. Todos os direitos reservados.</span><div class="footer-links"><a href="sobre.html">Sobre</a><a href="servicos.html">Serviços</a><a href="projetos.html">Projetos</a><a href="contacto.html">Contacto</a></div><span>BlackBird Dev · only excellence</span></div></footer>
 <script src="js/main.js"></script>
 <script src='js/contacto.js'></script>
-</body></html>
+</body></html> 

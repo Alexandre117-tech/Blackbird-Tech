@@ -50,19 +50,20 @@ section{padding-block:var(--sec)}
 
 
 /* Hero — mantém sempre fundo preto e texto claro */
-.home-hero{
-  padding:64px 0 84px;
-  background: url(/acessorios/fundo.jpg);
-  background-position: center;
+.home-hero {
+  padding: 64px 0 84px;
+  background:
+    linear-gradient(95deg, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.65) 52%, rgba(10, 10, 10, 0.25) 100%),
+    url("https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1800&q=85");
+  background-position: right center;
   background-size: cover;
   background-repeat: no-repeat;
-  color:#fff;
-  position:relative;
-  overflow:hidden;
-  border-bottom:1px solid var(--line);
-  padding-top:5.4rem;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+  padding-top: 5.4rem;
   margin-top: -0.1rem;
-  
 }
 .home-hero:after{content:"";position:absolute;width:450px;height:450px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-120px;top:-210px;box-shadow:0 0 0 50px rgba(255,255,255,.03),0 0 0 100px rgba(255,255,255,.02);pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center;position:relative;z-index:1}
